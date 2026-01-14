@@ -1,0 +1,7 @@
+.authContainer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: calc(100vh - 80px);
+  background: linear-gradient(135deg, #caeaff 0%, #ffffff 100%);
+}
